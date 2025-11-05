@@ -1,16 +1,26 @@
-## Hi there 👋
+<!--  bharath714’s GitHub Profile – 2025 Edition  -->
+<img align="right" width="350" src="https://github.com/bharath714.png?size=350" alt="Bharath714" />
 
-<!--
-**bharath714/bharath714** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm *Bharath*  
 
-Here are some ideas to get you started:
+**Full-Stack Explorer | Python | JavaScript | Open-Source Newbie**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Turning coffee into code, one commit at a time ☕  
+
+---
+
+### 🌟 *Quick Facts*
+- 🔭 Currently building *Codingraja* (my first big project)  
+- 🌱 Learning *React + FastAPI*  
+- 👯 Open to collaborate on *Python automation tools*  
+- 💬 Ask me about *VS Code tips* or *Git tricks*  
+- ⚡ Fun fact: I can debug with print statements… faster than you think  
+
+---
+
+### 🛠 *Tech Stack*
+
+```text
+Python   █████████████▒░░░░░░░ 70%
+JavaScript ████████▒░░░░░░░░░░ 40%
+HTML/CSS ██████▒░░░░░░░░░░░░ 30%
